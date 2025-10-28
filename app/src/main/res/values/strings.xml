@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 🔰 Tên ứng dụng -->
+    <string name="app_name">Football Quiz</string>
+
+    <!-- 🏠 MAIN ACTIVITY -->
+    <string name="title_main">⚽ FOOTBALL QUIZ ⚽</string>
+    <string name="hint_name">Nhập tên của bạn...</string>
+    <string name="confirm_name">✅ Xác nhận tên</string>
+    <string name="start_quiz">🎮 BẮT ĐẦU THI ĐẤU</string>
+
+    <!-- 🧑‍💻 CATEGORY ACTIVITY -->
+    <string name="welcome_message">👋 Xin chào, %1$s!\nHãy chọn chủ đề bạn muốn thi đấu:</string>
+    <string name="welcome_text">Chào mừng bạn! Chọn chủ đề thi đấu:</string>
+
+    <!-- 🏷️ Danh sách chủ đề -->
+    <string name="category_worldcup">🌍 World Cup</string>
+    <string name="category_player">👟 Cầu thủ</string>
+    <string name="category_club">🏟️ Câu lạc bộ</string>
+    <string name="category_tournament">🏆 Giải đấu</string>
+    <string name="category_all">🎯 Tất cả</string>
+
+    <!-- ⚙️ CHẾ ĐỘ CHƠI -->
+    <string name="mode_easy">😄 Dễ (Không giới hạn thời gian)</string>
+    <string name="mode_normal">🙂 Trung bình (15s / câu)</string>
+    <string name="mode_hard">🔥 Khó (10s / câu)</string>
+    <string name="select_mode">🎯 Chọn chế độ chơi:</string>
+
+    <!-- ❓ QUIZ ACTIVITY -->
+    <string name="quiz_title">⚽ FOOTBALL QUIZ ⚽</string>
+    <string name="quiz_timer">⏳ 15s</string>
+    <string name="default_question">Câu hỏi sẽ hiển thị tại đây</string>
+    <string name="answer_1">Đáp án 1</string>
+    <string name="answer_2">Đáp án 2</string>
+    <string name="answer_3">Đáp án 3</string>
+    <string name="answer_4">Đáp án 4</string>
+    <string name="next_question">➡️ Câu tiếp theo</string>
+    <string name="prev_question">⬅️ Câu trước</string>
+
+    <!-- 💡 TRỢ GIÚP (HELP BUTTONS) -->
+    <string name="help_5050">🌓 50/50</string>
+    <string name="help_hint">💡 Gợi ý</string>
+    <string name="help_skip">⏭️ Bỏ qua</string>
+    <string name="help_change">🔄 Đổi câu</string>
+
+    <!-- 🧠 THÔNG BÁO TRỢ GIÚP -->
+    <string name="used_help_warning">⚠️ Bạn đã dùng quyền này rồi!</string>
+    <string name="hint_message_start">💬 Gợi ý: Đáp án đúng ở vị trí thứ </string>
+    <string name="skip_message">⏭️ Bạn đã bỏ qua câu hỏi này!</string>
+    <string name="change_message">🔄 Câu hỏi đã được đổi!</string>
+    <string name="fifty_message">🌓 Đã loại bỏ 2 đáp án sai!</string>
+
+    <!-- 🏁 RESULT ACTIVITY -->
+    <string name="result_title">🏆 KẾT QUẢ TRÒ CHƠI 🏆</string>
+    <string name="your_score">Điểm của %1$s: %2$d / %3$d</string>
+    <string name="top_players">🌟 BẢNG XẾP HẠNG 🌟</string>
+    <string name="play_again">🔄 CHƠI LẠI</string>
+    <string name="exit">🚪 THOÁT</string>
+    <string name="reload">🔃 LÀM MỚI</string>
+    <string name="no_data">❌ Không có dữ liệu điểm!</string>
+
+    <!-- 🏅 SCORE LIST ACTIVITY -->
+    <string name="score_list_title">📊 DANH SÁCH NGƯỜI CHƠI</string>
+    <string name="back_to_home">🏠 Quay lại trang chủ</string>
+
+    <!-- 📢 THÔNG BÁO / TOASTS -->
+    <string name="no_question_found">❌ Không có câu hỏi nào trong cơ sở dữ liệu!</string>
+    <string name="quiz_finished">🎉 Bạn đã hoàn thành bài thi!</string>
+    <string name="skip_used">⏭️ Câu hỏi đã bị bỏ qua!</string>
+    <string name="help_used">⚠️ Bạn đã dùng quyền này rồi!</string>
+    <string name="question_changed">🔄 Câu hỏi mới đã được thay thế!</string>
+</resources>

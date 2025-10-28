@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 🎨 Màu chủ đạo -->
+    <color name="colorPrimary">#001F3F</color>       <!-- Xanh navy đậm (nền chính) -->
+    <color name="colorPrimaryDark">#001530</color>   <!-- Xanh đậm hơn cho thanh status -->
+    <color name="colorAccent">#00A86B</color>        <!-- Xanh ngọc (nút & điểm nhấn) -->
+
+    <!-- ⚽ Màu phụ -->
+    <color name="colorSecondary">#FFD700</color>     <!-- Vàng kim (tạo điểm nhấn, ví dụ biểu tượng cup) -->
+    <color name="colorBackground">#001F3F</color>    <!-- Nền chính (giống màu chủ đạo) -->
+    <color name="colorSurface">#003366</color>       <!-- Nền phụ (ví dụ khung quiz hoặc card) -->
+    <color name="colorTextPrimary">#FFFFFF</color>   <!-- Chữ trắng -->
+    <color name="colorTextSecondary">#CCCCCC</color> <!-- Chữ phụ / gợi ý -->
+
+    <!-- 🔘 Trạng thái -->
+    <color name="colorCorrect">#00C853</color>       <!-- Xanh lá sáng khi trả lời đúng -->
+    <color name="colorWrong">#D32F2F</color>         <!-- Đỏ khi trả lời sai -->
+    <color name="colorButton">#00804B</color>        <!-- Màu nút chuẩn -->
+    <color name="colorButtonText">#FFFFFF</color>    <!-- Màu chữ trên nút -->
+</resources>

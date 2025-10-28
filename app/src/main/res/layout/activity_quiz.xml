@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#001F3F"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 🏆 Tiêu đề Quiz -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:text="@string/quiz_title"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- ⏳ Đồng hồ đếm ngược -->
+    <TextView
+        android:id="@+id/tvTimer"
+        android:text="@string/quiz_timer"
+        android:textColor="#FFD700"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- 💡 Hàng nút trợ giúp -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        style="?android:attr/buttonBarStyle"
+        android:layout_marginBottom="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btn5050"
+            style="?android:attr/buttonBarButtonStyle"
+            android:text="@string/help_5050"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:backgroundTint="#007AFF"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp" />
+
+        <Button
+            android:id="@+id/btnHint"
+            style="?android:attr/buttonBarButtonStyle"
+            android:text="@string/help_hint"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:backgroundTint="#FFA500"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp" />
+
+        <Button
+            android:id="@+id/btnSkip"
+            style="?android:attr/buttonBarButtonStyle"
+            android:text="@string/help_skip"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:backgroundTint="#00A86B"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp" />
+
+        <Button
+            android:id="@+id/btnChange"
+            style="?android:attr/buttonBarButtonStyle"
+            android:text="@string/help_change"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:backgroundTint="#9C27B0"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!-- ❓ Câu hỏi -->
+    <TextView
+        android:id="@+id/tvQuestion"
+        android:text="@string/default_question"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- ✅ Danh sách đáp án -->
+    <RadioGroup
+        android:id="@+id/rgOptions"
+        android:orientation="vertical"
+        android:layout_marginBottom="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rbOption1"
+            android:text="@string/answer_1"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:buttonTint="#00A86B"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="16dp"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:layout_marginBottom="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RadioButton
+            android:id="@+id/rbOption2"
+            android:text="@string/answer_2"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:buttonTint="#00A86B"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="16dp"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:layout_marginBottom="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RadioButton
+            android:id="@+id/rbOption3"
+            android:text="@string/answer_3"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:buttonTint="#00A86B"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="16dp"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:layout_marginBottom="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RadioButton
+            android:id="@+id/rbOption4"
+            android:text="@string/answer_4"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:buttonTint="#00A86B"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="16dp"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:layout_marginBottom="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </RadioGroup>
+
+    <!-- 🔘 Nút điều hướng -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btnPrevious"
+            style="?android:attr/buttonBarButtonStyle"
+            android:text="@string/prev_question"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:backgroundTint="#007AFF"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnNext"
+            style="?android:attr/buttonBarButtonStyle"
+            android:text="@string/next_question"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:backgroundTint="#00A86B"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+</LinearLayout>
